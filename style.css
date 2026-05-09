@@ -1,0 +1,189 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+.contain{
+    text-align: center;
+    height: 80px;
+    width: 100%;
+    padding-top: 50px;
+    font-size: 26px;
+    color: white;
+    background-image: url("Hackers.png");
+    background-size: contain;
+    transition: all 1s ease-in;
+}
+.contain:hover{
+    font-size: 37px;
+}
+ul{
+    height: 90px;
+    width: 100%;
+    color: yellow;
+    background-image: url("3\ hackers.png");
+    background-size: contain;
+    text-align: center;
+    margin-top: 10px;
+    transition: all 1s ease-in;
+    
+}
+ul:hover{
+    font-size: 20px;
+}
+
+.head{
+    height: 40px;
+    width: 100%;
+    border: 2px solid black;
+    text-align: center;
+    background-color: cadetblue;
+    color: red;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: all 1s ease-in;
+}
+.head:hover{
+    transform: translate(80px);
+}
+.main{
+    display: flex;
+    justify-content: space-between;
+    background-color: black;
+}
+.para{
+    display: flex;
+    color: red;
+    font-size: 16px;
+}
+.p1{
+    margin-left: 100px;
+}
+
+.p2{
+    margin-left: 380px;
+}
+.p3{
+    margin-left: 300px;
+}
+
+.Assist{
+    height: 150px;
+    width: 150px;
+    border: 3px solid black;
+    text-align: center;
+    background-color: deeppink;
+    position: fixed;
+    top: 50px;
+    left: 50px;
+}
+.Assist a{
+    color: black;
+    text-decoration: none;
+}
+.Examples{
+    height: 40px;
+    width: 700px;
+    border: 3px solid black;
+    background-color: blueviolet;
+    font-size: 24px;
+    margin-top: 10px;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    animation: animation 3s ease-in infinite alternate;
+}
+
+@keyframes animation{
+    0% {
+        left: 0px;
+    }
+    50%{
+        background-color: yellow;
+    }
+    100% {
+        left: 800px;
+    }
+
+}
+.ex1{
+    text-align: center;
+    margin-top: 20px;
+    font-size: 24px;
+    color: white;
+}
+.spinning{
+    position: absolute;
+    height: 200px;
+    width: 200px;
+    border: 4px solid black;
+    margin-top: 15px;
+    animation: flex 4s ease-in infinite alternate;
+}
+.spinyflex{
+    display: flex;
+    justify-content: center;
+}
+
+@keyframes flex{
+    0%{
+        left: 0px;
+    }
+    50%{
+        transform: scale(1.3);
+    }
+    100%{
+        left: 1200px;
+    }
+}
+.fax{
+    font-size: 20px;
+    text-align: center;
+    position: relative;
+    top: 250px;
+    color: white;
+}
+.ex2{
+    position: relative;
+    top: 280px;
+    text-align: center;
+    margin-top: 20px;
+    font-size: 24px;
+    color: white;
+}
+.spinning1{
+    position: absolute;
+    top: 1150px;
+    height: 200px;
+    width: 200px;
+    border: 4px solid black;
+    animation: Test 4s ease-in infinite alternate-reverse;
+}
+.spinyex{
+    display: flex;
+    justify-content: center;
+}
+
+@keyframes Test{
+    0%{
+        left: 0px;
+    }
+    50%{
+        transform: scale(1.3);
+    }
+    100%{
+        left: 1200px;
+    }
+}
+.only{
+    font-size: 20px;
+    text-align: center;
+    position: relative;
+    top: 565px;
+    color: white;
+}
+
+body{
+    background-color: #3c3c3c
+}

@@ -1,0 +1,13 @@
+li{
+    font-size: 26px;
+  
+}
+.centre{
+    position: absolute;
+    top: 35%;
+    left: 35%;
+    color: white;
+}
+body{
+    background-color: black;
+}
